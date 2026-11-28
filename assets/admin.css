@@ -1,0 +1,62 @@
+.bouncelayer-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 16px;
+	margin: 16px 0 8px;
+}
+.bouncelayer-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 4px 16px 12px;
+}
+.bouncelayer-card h2 {
+	font-size: 14px;
+	margin: 12px 0 8px;
+}
+.bouncelayer-inline {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+.bouncelayer-inline .regular-text {
+	flex: 1 1 180px;
+	width: auto;
+}
+.bouncelayer-status.is-on::before {
+	content: "";
+	display: inline-block;
+	width: 8px;
+	height: 8px;
+	margin-right: 6px;
+	border-radius: 50%;
+	background: #00a32a;
+}
+.bouncelayer-big {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: center;
+	font-size: 16px;
+}
+.bouncelayer-stats {
+	display: flex;
+	gap: 24px;
+}
+.bouncelayer-stats strong {
+	display: block;
+	font-size: 24px;
+	line-height: 1.2;
+}
+.bouncelayer-danger.button-link {
+	color: #b32d2e;
+}
+.bouncelayer-result {
+	border-left: 4px solid #00a32a;
+	padding: 6px 10px;
+	background: #f6f7f7;
+}
+.bouncelayer-result.is-block {
+	border-left-color: #d63638;
+}
